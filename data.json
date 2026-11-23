@@ -1,0 +1,148 @@
+{
+  "profile": {
+    "name": "Kwame Danso Osei-Ansah",
+    "tagline": "Electrical & Electronics Eng. Graduate | IoT Enthusiast",
+    "cvUrl": "documents/Kwame DansoOsei-Ansah CV.pdf",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Headshot of Kwame Danso in a business casual outfit",
+    "aboutParagraphs": [
+      "I'm a person who is passionate about electronics and how they work. I also love working with my hands to create things which led me to learn some skills to make it easier to do this.",
+      "I am an Electrical and Electronics Engineering graduate from the University of Ghana with a strong interest in IoT and automation, and I enjoy working on projects that combine hardware and software.",
+      "At my core, I am a person who enjoys reading, solving puzzles and discovering how machines work (by taking them apart if I can)."
+    ]
+  },
+  "skills": [
+    "HTML & CSS",
+    "C++",
+    "Python",
+    "3D Modelling",
+    "Soldering",
+    "Photo/ Video Editing",
+    "DIY",
+    "Technical Support",
+    "Networking"
+  ],
+  "projects": [
+    {
+      "title": "Smart Bin",
+      "description": "A smart dustbin to segregate paper and plastic from other waste.",
+      "highlights": [
+        "Uses object recognition to segregate waste",
+        "Opens when a person approaches the bin",
+        "Sends an SMS when the bin gets full"
+      ],
+      "image": "images/smart_bin.jpg",
+      "imageAlt": "Smart dustbin image.",
+      "imageFit": "object-contain"
+    },
+    {
+      "title": "Kollector",
+      "description": "A remote controlled robot for collecting plastic waste floating on water surfaces.",
+      "highlights": [
+        "Uses mobile app to control the drone",
+        "Incorporates a treadmill for collecting waste"
+      ],
+      "image": "images/water_bin.png",
+      "imageAlt": "Kollector on water surface collecting plastic waste",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "U-vest",
+      "description": "A smart vest for aiding obstacle avoidance for visually impaired individuals.",
+      "highlights": [
+        "Uses ultrasonic sensors to identify obstacles",
+        "Relays information to the user as vibrations based on the direction",
+        "Uses an AI model to inform the user of the nature of the obstacle"
+      ],
+      "image": "images/vest.jpg",
+      "imageAlt": "Ultrasonic Vest",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "Fan Cleaner",
+      "description": "A device for cleaning the blades of ceiling fans without the need to take them down.",
+      "highlights": [
+        "Uses modular rollers to clean the blades",
+        "Has a dust cage to collect the dust from the blades",
+        "Controlled with a bluetooth mobile app"
+      ],
+      "image": "images/fan_cleaner.jpg",
+      "imageAlt": "Fan cleaner device mounted on ceiling fan",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "Phone Cooler",
+      "description": "A DIY device for cooling phones during heavy use.",
+      "highlights": [
+        "Heat sink to absorb and dissipate heat from the phone",
+        "DC fan to remove heat from the heat sink",
+        "Holding bracket to keep cooler on the phone"
+      ],
+      "image": "images/phone_cooler.jpg",
+      "imageAlt": "DIY active phone cooler mounted on a smartphone",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "Proximity Alarm",
+      "description": "An alarm system to detect when a person enters an area.",
+      "highlights": [
+        "Detects motion within and around a designated area",
+        "Determines how close the motion is to the area",
+        "Sounds an alarm and informs the operator when the motion is within the area"
+      ],
+      "image": "images/prox.jpg",
+      "imageAlt": "Proximity alarm motion detection module",
+      "imageFit": "object-cover"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Tutor",
+      "details": "Aaenics UMaT | 2023-2025",
+      "image": "images/aaenics.jpg",
+      "imageAlt": "Aaenics UMaT tutors at a general meeting"
+    },
+    {
+      "role": "Exhibiter",
+      "details": "ARC- EDS | 2025",
+      "image": "images/AICC.jpg",
+      "imageAlt": "Exhibition team in front of the Accra International Conference Center"
+    },
+    {
+      "role": "Laptop Repairer",
+      "details": "K&K Solutions | 2022-2025",
+      "image": "images/laptop.jpg",
+      "imageAlt": "A laptop repair technician working on a laptop"
+    },
+    {
+      "role": "DIY Phone Repair",
+      "details": "K&K Solutions | 2023",
+      "image": "images/button_replace.jpg",
+      "imageAlt": "A Tecno phone with a push button where the power button used to be"
+    },
+    {
+      "role": "Poster Presentation",
+      "details": "University of Mines and Technology | 2024",
+      "image": "images/poster.jpg",
+      "imageAlt": "A poster presentation at the University of Mines and Technology"
+    },
+    {
+      "role": "Network Installation",
+      "details": "SkyNet Installations | 2025",
+      "image": "images/network.jpg",
+      "imageAlt": "Network installation work in progress"
+    },
+    {
+      "role": "Intern",
+      "details": "Ghana Grid Company Limited | 2024",
+      "image": "images/gridco.jpg",
+      "imageAlt": "Internship at Ghana Grid Company Limited"
+    },
+    {
+      "role": "Tutor",
+      "details": "Festive Kids STEM Boot Camp | 2023",
+      "image": "images/festive.jpg",
+      "imageAlt": "Tutor and students at a STEM boot camp"
+    }
+  ]
+}
