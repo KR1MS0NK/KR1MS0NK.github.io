@@ -97,16 +97,16 @@ document.addEventListener("DOMContentLoaded", async () => {
           return `
             <div class="carousel-item px-4">
               <div class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col md:flex-row h-full">
-                <div class="md:w-1/2 p-6">
+                <div class="w-full md:w-1/2 p-6 flex flex-col justify-center">
                   <h3 class="text-xl font-bold mb-4">${project.title}</h3>
                   <p class="text-gray-700 mb-4">${project.description}</p>
                   <ul class="text-sm text-gray-600 space-y-2">
                     ${highlightsHtml}
                   </ul>
                 </div>
-                <div class="md:w-1/2">
+                <div class="w-full md:w-1/2 aspect-[4/3] md:aspect-auto md:h-72 shrink-0 bg-gray-100 overflow-hidden">
                   <img src="${project.image}" alt="${project.imageAlt || project.title}"
-                    class="w-full h-full ${fitClass}" loading="lazy">
+                    class="w-full h-full ${fitClass} object-center" loading="lazy">
                 </div>
               </div>
             </div>`;
