@@ -1,73 +1,153 @@
 {
   "profile": {
     "name": "Kwame Danso Osei-Ansah",
-    "tagline": "Electrical & Electronics Eng. Graduate | IoT Enthusiast",
+    "tagline": "Electrical & Electronics Eng. Graduate | IoT & Embedded Systems",
     "cvUrl": "documents/Kwame DansoOsei-Ansah CV.pdf",
     "profileImage": "images/profile.jpg",
     "profileAlt": "Headshot of Kwame Danso in a business casual outfit",
     "aboutParagraphs": [
       "I'm a person who is passionate about electronics and how they work. I also love working with my hands to create things which led me to learn some skills to make it easier to do this.",
-      "I am an Electrical and Electronics Engineering graduate from the University of Ghana with a strong interest in IoT and automation, and I enjoy working on projects that combine hardware and software.",
+      "I am a BSc. Electrical and Electronics Engineering graduate from the University of Mines and Technology (UMaT) with a strong interest in IoT, embedded systems, and automation, building projects that combine hardware and software.",
       "At my core, I am a person who enjoys reading, solving puzzles and discovering how machines work (by taking them apart if I can)."
     ]
   },
   "skills": [
-    "HTML & CSS",
-    "C++",
+    "C / C++",
     "Python",
-    "3D Modelling",
-    "Soldering",
-    "Photo/ Video Editing",
-    "DIY",
-    "Technical Support",
-    "Networking"
+    "HTML & CSS",
+    "Arduino & ESP32",
+    "IoT & Automation",
+    "SolidWorks & 3D Modelling",
+    "Soldering & Hardware Repair",
+    "MATLAB & LabVIEW",
+    "Electron & Android Studio",
+    "Network Installation",
+    "Photo / Video Editing",
+    "Technical Support"
   ],
   "projects": [
     {
-      "title": "Smart Bin",
-      "description": "A smart dustbin to segregate paper and plastic from other waste.",
+      "title": "Gesture-Controlled Rover (Wireless)",
+      "description": "A wireless rover controlled via real-time hand movements using ESP32 and NRF24L01 radio modules (Oct 2026).",
       "highlights": [
-        "Uses object recognition to segregate waste",
-        "Opens when a person approaches the bin",
-        "Sends an SMS when the bin gets full"
+        "Translates hand gestures into wireless drive commands",
+        "Built on ESP32 microcontrollers with NRF24L01 transceivers"
       ],
-      "image": "images/smart_bin.jpg",
-      "imageAlt": "Smart dustbin image.",
-      "imageFit": "object-contain"
-    },
-    {
-      "title": "Kollector",
-      "description": "A remote controlled robot for collecting plastic waste floating on water surfaces.",
-      "highlights": [
-        "Uses mobile app to control the drone",
-        "Incorporates a treadmill for collecting waste"
-      ],
-      "image": "images/water_bin.png",
-      "imageAlt": "Kollector on water surface collecting plastic waste",
+      "image": "images/gesture_rover_wireless.jpg",
+      "imageAlt": "Wireless ESP32 and NRF24L01 gesture-controlled rover",
       "imageFit": "object-cover"
     },
     {
-      "title": "U-vest",
-      "description": "A smart vest for aiding obstacle avoidance for visually impaired individuals.",
+      "title": "Soil Health Checker",
+      "description": "An agricultural sensor system built to measure soil NPK levels, temperature, and moisture content (Sep 2026).",
       "highlights": [
-        "Uses ultrasonic sensors to identify obstacles",
-        "Relays information to the user as vibrations based on the direction",
-        "Uses an AI model to inform the user of the nature of the obstacle"
+        "Measures Nitrogen, Phosphorus, and Potassium (NPK) levels",
+        "Monitors real-time soil temperature and water content"
       ],
-      "image": "images/vest.jpg",
-      "imageAlt": "Ultrasonic Vest",
+      "image": "images/soil_checker.jpg",
+      "imageAlt": "Soil health monitoring sensor system",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "Plastic Bottle Recycler",
+      "description": "An Arduino-controlled recycling machine that converts discarded plastic bottles into usable 3D printing filament (Jul–Dec 2026).",
+      "highlights": [
+        "Processes waste PET plastic bottles into continuous 3D printer filament",
+        "Uses Arduino-based temperature and motor feed control"
+      ],
+      "image": "images/bottle_recycler.jpg",
+      "imageAlt": "Arduino plastic bottle to 3D printer filament recycler",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "Transcriber",
+      "description": "An AI-powered web application for digitizing and transcribing handwritten notes into text (Mar 2026).",
+      "highlights": [
+        "Uses AI handwriting recognition to convert handwritten pages into digital text",
+        "Accessible directly through a lightweight web interface"
+      ],
+      "image": "images/transcriber.jpg",
+      "imageAlt": "AI handwriting transcription web application interface",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "Shrink (Diary App)",
+      "description": "A password-protected journaling application packaged for both Windows desktop and Android mobile (Mar 2026).",
+      "highlights": [
+        "Secured with password protection for private daily journaling",
+        "Packaged as a Windows executable (.exe) via Electron and built as an Android .apk in Android Studio"
+      ],
+      "image": "images/shrink_app.jpg",
+      "imageAlt": "Shrink password-protected diary app on desktop and Android",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "Graph App",
+      "description": "A desktop utility for plotting mathematical and data graphs, packaged as a standalone Windows executable (Mar 2026).",
+      "highlights": [
+        "Provides a clean interface for quick data and function plotting",
+        "Built with web technologies and packaged as a Windows .exe using Electron"
+      ],
+      "image": "images/graph_app.jpg",
+      "imageAlt": "Electron Graph App plotting interface",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "Gesture-Controlled Robot (Wired)",
+      "description": "An Arduino-powered rover controlled through a wired hand-gesture interface (Oct 2025).",
+      "highlights": [
+        "Captures hand orientation to steer and drive the rover",
+        "Implemented with Arduino microcontroller logic and wired serial control"
+      ],
+      "image": "images/gesture_robot_wired.jpg",
+      "imageAlt": "Wired Arduino gesture-controlled robot",
       "imageFit": "object-cover"
     },
     {
       "title": "Fan Cleaner",
-      "description": "A device for cleaning the blades of ceiling fans without the need to take them down.",
+      "description": "A device for cleaning the blades of ceiling fans without the need to take them down (2025).",
       "highlights": [
         "Uses modular rollers to clean the blades",
         "Has a dust cage to collect the dust from the blades",
-        "Controlled with a bluetooth mobile app"
+        "Controlled with a Bluetooth mobile app"
       ],
       "image": "images/fan_cleaner.jpg",
       "imageAlt": "Fan cleaner device mounted on ceiling fan",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "U-vest",
+      "description": "A smart vest using Arduino and ESP32 to aid obstacle avoidance for visually impaired individuals (Apr 2025).",
+      "highlights": [
+        "Uses ultrasonic sensors to identify obstacle proximity",
+        "Relays directional feedback to the user as vibrations",
+        "Uses object detection and audio cues to identify obstacle types"
+      ],
+      "image": "images/vest.jpg",
+      "imageAlt": "Ultrasonic assistive vest",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "Proximity Alarm",
+      "description": "An alarm system to detect when a person enters a designated area (2024).",
+      "highlights": [
+        "Detects motion within and around a designated area",
+        "Determines how close the motion is to the area",
+        "Sounds an alarm and informs the operator when motion enters the zone"
+      ],
+      "image": "images/prox.jpg",
+      "imageAlt": "Proximity alarm system",
+      "imageFit": "object-cover"
+    },
+    {
+      "title": "Kollector",
+      "description": "A remote-controlled Arduino rover designed to collect plastic waste floating on water surfaces (Mar 2024).",
+      "highlights": [
+        "Uses mobile app to control the aquatic rover",
+        "Incorporates a treadmill conveyor mechanism for collecting floating debris"
+      ],
+      "image": "images/water_bin.png",
+      "imageAlt": "Kollector on water surface collecting plastic waste",
       "imageFit": "object-cover"
     },
     {
@@ -76,55 +156,49 @@
       "highlights": [
         "Heat sink to absorb and dissipate heat from the phone",
         "DC fan to remove heat from the heat sink",
-        "Holding bracket to keep cooler on the phone"
+        "Holding bracket to keep cooler mounted on the phone"
       ],
       "image": "images/phone_cooler.jpg",
-      "imageAlt": "DIY active phone cooler mounted on a smartphone",
+      "imageAlt": "DIY active phone cooler",
       "imageFit": "object-cover"
     },
     {
-      "title": "Proximity Alarm",
-      "description": "An alarm system to detect when a person enters an area.",
+      "title": "Smart Bin",
+      "description": "An Arduino prototype dustbin to segregate paper and plastic from other waste (Jul 2022).",
       "highlights": [
-        "Detects motion within and around a designated area",
-        "Determines how close the motion is to the area",
-        "Sounds an alarm and informs the operator when the motion is within the area"
+        "Uses object recognition to segregate paper and plastic waste",
+        "Proximity sensing opens the lid automatically on approach",
+        "Sends an SMS alert when the bin gets full"
       ],
-      "image": "images/prox.jpg",
-      "imageAlt": "Proximity alarm motion detection module",
-      "imageFit": "object-cover"
+      "image": "images/smart_bin.jpg",
+      "imageAlt": "Smart dustbin image.",
+      "imageFit": "object-contain"
     }
   ],
   "experience": [
     {
-      "role": "Tutor",
-      "details": "Aaenics UMaT | 2023-2025",
-      "image": "images/aaenics.jpg",
-      "imageAlt": "Aaenics UMaT tutors at a general meeting"
+      "role": "Exhibitor",
+      "details": "AfriLabs Annual Gathering 2026 (Cotonou, Benin) | Nov 2026",
+      "image": "images/afrilabs_2026.jpg",
+      "imageAlt": "Exhibiting project work at AfriLabs Annual Gathering 2026 in Cotonou, Benin"
     },
     {
-      "role": "Exhibiter",
-      "details": "ARC- EDS | 2025",
+      "role": "Makerspace Coordinator",
+      "details": "Aaenics Engineering Limited | 2026",
+      "image": "images/makerspace_coordinator.jpg",
+      "imageAlt": "Guiding students in robotics and computing at Aaenics Makerspace"
+    },
+    {
+      "role": "National Service Personnel",
+      "details": "Aaenics Engineering Limited | 2025-2026",
+      "image": "images/aaenics_nss.jpg",
+      "imageAlt": "Engineering operations at Aaenics Engineering Headquarters"
+    },
+    {
+      "role": "Exhibitor",
+      "details": "ARC-EDS (Accra International Conference Centre) | 2025",
       "image": "images/AICC.jpg",
       "imageAlt": "Exhibition team in front of the Accra International Conference Center"
-    },
-    {
-      "role": "Laptop Repairer",
-      "details": "K&K Solutions | 2022-2025",
-      "image": "images/laptop.jpg",
-      "imageAlt": "A laptop repair technician working on a laptop"
-    },
-    {
-      "role": "DIY Phone Repair",
-      "details": "K&K Solutions | 2023",
-      "image": "images/button_replace.jpg",
-      "imageAlt": "A Tecno phone with a push button where the power button used to be"
-    },
-    {
-      "role": "Poster Presentation",
-      "details": "University of Mines and Technology | 2024",
-      "image": "images/poster.jpg",
-      "imageAlt": "A poster presentation at the University of Mines and Technology"
     },
     {
       "role": "Network Installation",
@@ -133,16 +207,52 @@
       "imageAlt": "Network installation work in progress"
     },
     {
+      "role": "Laptop Repairer",
+      "details": "K&K Solutions | 2022-2025",
+      "image": "images/laptop.jpg",
+      "imageAlt": "A laptop repair technician working on a laptop"
+    },
+    {
+      "role": "IoT Head",
+      "details": "Aaenics UMaT | 2024",
+      "image": "images/aaenics_iot.jpg",
+      "imageAlt": "Leading IoT and robotics training at Aaenics UMaT"
+    },
+    {
       "role": "Intern",
       "details": "Ghana Grid Company Limited | 2024",
       "image": "images/gridco.jpg",
       "imageAlt": "Internship at Ghana Grid Company Limited"
     },
     {
+      "role": "Poster Presentation",
+      "details": "University of Mines and Technology | 2024",
+      "image": "images/poster.jpg",
+      "imageAlt": "A poster presentation at the University of Mines and Technology"
+    },
+    {
+      "role": "Tutor",
+      "details": "Aaenics UMaT | 2023",
+      "image": "images/aaenics.jpg",
+      "imageAlt": "Aaenics UMaT tutors at a general meeting"
+    },
+    {
+      "role": "DIY Phone Repair",
+      "details": "K&K Solutions | 2023",
+      "image": "images/button_replace.jpg",
+      "imageAlt": "A Tecno phone with a push button where the power button used to be"
+    },
+    {
       "role": "Tutor",
       "details": "Festive Kids STEM Boot Camp | 2023",
       "image": "images/festive.jpg",
       "imageAlt": "Tutor and students at a STEM boot camp"
+    },
+    {
+      "role": "Robotics Club President",
+      "details": "Mfantsipim High School | 2020-2021",
+      "image": "images/mfantsipim_robotics.jpg",
+      "imageAlt": "Mfantsipim High School Robotics and Computing Club"
     }
   ]
 }
