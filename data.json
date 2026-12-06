@@ -44,7 +44,7 @@
         "Measures Nitrogen, Phosphorus, and Potassium (NPK) levels",
         "Monitors real-time soil temperature and water content"
       ],
-      "image": "images/soil_checker.jpg",
+      "image": "images/npk.jpeg",
       "imageAlt": "Soil health monitoring sensor system",
       "imageFit": "object-cover"
     },
@@ -55,7 +55,7 @@
         "Processes waste PET plastic bottles into continuous 3D printer filament",
         "Uses Arduino-based temperature and motor feed control"
       ],
-      "image": "images/bottle_recycler.jpg",
+      "image": "images/pet.jpeg",
       "imageAlt": "Arduino plastic bottle to 3D printer filament recycler",
       "imageFit": "object-cover"
     },
