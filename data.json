@@ -99,7 +99,7 @@
         "Captures hand orientation to steer and drive the rover",
         "Implemented with Arduino microcontroller logic and wired serial control"
       ],
-      "image": "images/robothand.jpeg",
+      "image": "images/armhand.jpeg",
       "imageAlt": "Wired Arduino gesture-controlled robot",
       "imageFit": "object-cover"
     },
