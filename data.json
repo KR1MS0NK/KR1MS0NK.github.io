@@ -77,7 +77,7 @@
         "Secured with password protection for private daily journaling",
         "Packaged as a Windows executable (.exe) via Electron and built as an Android .apk in Android Studio"
       ],
-      "image": "images/shrink_app.jpg",
+      "image": "images/shrink.jpeg",
       "imageAlt": "Shrink password-protected diary app on desktop and Android",
       "imageFit": "object-cover"
     },
