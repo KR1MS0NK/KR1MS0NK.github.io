@@ -33,7 +33,7 @@
         "Translates hand gestures into wireless drive commands",
         "Built on ESP32 microcontrollers with NRF24L01 transceivers"
       ],
-      "image": "images/gesture_rover_wireless.jpg",
+      "image": "images/4wdhand.jpeg",
       "imageAlt": "Wireless ESP32 and NRF24L01 gesture-controlled rover",
       "imageFit": "object-cover"
     },
@@ -99,7 +99,7 @@
         "Captures hand orientation to steer and drive the rover",
         "Implemented with Arduino microcontroller logic and wired serial control"
       ],
-      "image": "images/gesture_robot_wired.jpg",
+      "image": "images/robothand.jpeg",
       "imageAlt": "Wired Arduino gesture-controlled robot",
       "imageFit": "object-cover"
     },
